@@ -9,3 +9,6 @@ https://github.com/Dustin-Adler/Craftesy/wiki/Sample-State
 
 Frontend Routes and Components: 
 https://github.com/Dustin-Adler/Craftesy/wiki/Frontend-Routes-and-Components
+
+Backend Routes: 
+https://github.com/Dustin-Adler/Craftesy/wiki/Backend-Routes
