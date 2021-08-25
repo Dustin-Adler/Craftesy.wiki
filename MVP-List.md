@@ -36,4 +36,4 @@ Crafetsy is a Etsy clone with a twist. It will have very similar functionality t
 * Users can create a store and become Sellers
 * Sellers can upload images and descriptions for the items that they will have in their store.
 * Sellers can remove items from the store and adjust/view inventory
-* Inventory should change to reflect sale
+* Inventory should change to reflect sales dynamically
