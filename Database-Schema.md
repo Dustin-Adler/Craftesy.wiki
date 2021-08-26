@@ -11,9 +11,9 @@
 | updated_at      | datetime  | not null                  |
 * index on email, to quickly find the account
 * index on session_token
-_A user has_one cart_
-_A user has_many reviews_
-_A user has_many products: this would be in the case that the user is also a seller_
+* _A user has_one cart_
+* _A user has_many reviews_
+* _A user has_many products: this would be in the case that the user is also a seller_
 
 ## Products 
 | Column Name | Data Type | Details                        |
@@ -27,7 +27,7 @@ _A user has_many products: this would be in the case that the user is also a sel
 | updated_at  | datetime  | not null                       |
 * index on name, search bar will be looking for items by name
 * index on seller_id, foreign key referencing the user that owns the shop this item came from
-_A product belongs to a seller_
+* _A product belongs to a seller_
 
 ## Carts
 | Column Name | Data Type | Details                        |
@@ -41,9 +41,9 @@ _A product belongs to a seller_
 * shopper_id foreign key referencing the user who owns the cart
 * product_id letting us know what's in the cart
 * seller_id so we can distribute money correctly on sale
-_A cart will belong to a user_
-_A cart has many products_
-_A cart has many sellers: products can come from many different distributers/ creators_
+* _A cart will belong to a user_
+* _A cart has many products_
+* _A cart has many sellers: products can come from many different distributers/ creators_
 
 ## Reviews
 | Column Name | Data Type | Details                        |
@@ -57,8 +57,8 @@ _A cart has many sellers: products can come from many different distributers/ cr
 | updated_at  | datetime  | not null                       |
 * author_id references the user that wrote the review
 * product_id references the product that is being reviewed
-_A review belongs to a user_
-_A review belongs to a product_
+* _A review belongs to a user_
+* _A review belongs to a product_
 
 # Bonus
 ## Shops
@@ -71,5 +71,5 @@ _A review belongs to a product_
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 * owner_id references a user
-_A Shop has_one user: this is the person that is running the shop_
-_A Shop has_many products: all of the things that are for sale from a seller/user_
+* _A Shop has_one user: this is the person that is running the shop_
+* _A Shop has_many products: all of the things that are for sale from a seller/user_
