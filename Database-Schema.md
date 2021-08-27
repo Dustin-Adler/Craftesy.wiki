@@ -21,12 +21,14 @@
 | id          | integer   | primary key                    |
 | name        | string    | not null, indexed              |
 | description | text      | not null                       |
+| category    | string    | not null, included in [...categories], indexed |
 | price       | float     | not null                       |
 | seller_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on name, search bar will be looking for items by name
 * index on seller_id, foreign key referencing the user that owns the shop this item came from
+* index on category name to find all products of a similar category
 * _A product belongs to a seller_
 
 ## Carts
