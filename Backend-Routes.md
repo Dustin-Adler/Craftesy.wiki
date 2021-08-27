@@ -23,3 +23,7 @@
 * ``POST /api/carts/`` - when a customer adds an item to their cart
 * ``DELETE /api/carts/`` - when a customer removes something from their cart
 
+### Reviews 
+* ``POST /api/:product_id/reviews`` - creates a review
+* ``PATCH /api/:product_id/reviews/:id`` - edit a review
+* ``DELETE /api/:product_id/reviews/:id`` - delete a review
