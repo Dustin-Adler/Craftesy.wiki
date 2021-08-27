@@ -19,6 +19,7 @@
 * ``DELETE /api/products`` - delete a product
 
 ### Carts
-* ``GET /api/shopping_cart/:id`` - displays the shopping cart all products contained.
-* ``POST /api/shopping_cart`` - create shopping cart
-* ``PATCH /api/shoppping_cart`` - update shopping cart
+* ``GET /api/carts/:id`` - displays all items in a users cart.
+* ``POST /api/carts/`` - create new cart
+* ``PATCH /api/carts/`` - add and remove items from a cart
+* ``DELETE /api/carts/
