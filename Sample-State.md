@@ -41,15 +41,17 @@
               rating: 2,
             },
         },
-        shoppingCart: {
+        Cart: {
             1: {
               id: 1,
               productId: 2,
+              userId: 1,
               quantity: 1,
             },
             2: {
               id: 2,
               productId: 1,
+              userId: 1,
               quantity: 1,
             },
         },
