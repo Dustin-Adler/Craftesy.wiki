@@ -17,7 +17,7 @@
 * ``/cart``: **Route**
     * ``cart-items`` : _Component_
 
-* ``/${category}/details`` **Route**
+* ``/${category}/:id/details`` **Route**
     * ``product-details`` : _Component_
     * ``product-reviews`` : _Component_
 
