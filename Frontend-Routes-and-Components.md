@@ -12,10 +12,14 @@
     * ``nav links`` _Component_
     * ``footer`` _Component_
     * ``splash`` _Component_
-    * ``login`` __Modal__ Etsy only has a modal on the main page that can be used to sign in.
+    * ``login`` _Modal_ Etsy only has a modal on the main page that can be used to sign in.
 
 * ``/cart``: **Route**
     * ``cart-items`` : _Component_
+
+* ``/${category}/details`` **Route**
+    * ``product-details`` : _Component_
+    * ``product-reviews`` : _Component_
 
 * ``/weapons``: **Route**
     * ``swords-product`` : _Component_
