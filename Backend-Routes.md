@@ -15,9 +15,9 @@
 ### Products
 * ``GET /api/products`` - all products and search
 * ``GET /api/products/:id`` - show page with additional pictures, a description, and reviews of the product
-* ``POST /api/products`` - create a new product _bonus for shops_
-* ``PATCH /api/products`` - update a product _bonus for shops_
-* ``DELETE /api/products`` - delete a product _bonus for shops_
+* ``POST /api/products`` - create a new product **_bonus for shops_**
+* ``PATCH /api/products`` - update a product **_bonus for shops_**
+* ``DELETE /api/products`` - delete a product **_bonus for shops_**
 
 ### Carts
 * ``POST /api/carts/`` - when a customer adds an item to their cart
