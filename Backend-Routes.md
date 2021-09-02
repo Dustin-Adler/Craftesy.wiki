@@ -13,11 +13,11 @@
 * ``DELETE /api/session`` - log out
 
 ### Products
-* ``GET /api/products`` - all products
-* ``GET /api/products/:id`` - product show page
-* ``POST /api/products`` - create a new product
-* ``PATCH /api/products`` - update a product
-* ``DELETE /api/products`` - delete a product
+* ``GET /api/products`` - all products and search
+* ``GET /api/products/:id`` - show page with additional pictures, a description, and reviews of the product
+* ``POST /api/products`` - create a new product _bonus for shops_
+* ``PATCH /api/products`` - update a product _bonus for shops_
+* ``DELETE /api/products`` - delete a product _bonus for shops_
 
 ### Carts
 * ``POST /api/carts/`` - when a customer adds an item to their cart
@@ -25,5 +25,5 @@
 
 ### Reviews 
 * ``POST /api/:product_id/reviews`` - creates a review
-* ``PATCH /api/:product_id/reviews/:id`` - edit a review
-* ``DELETE /api/:product_id/reviews/:id`` - delete a review
+* ``PATCH /api/:reviews/:id`` - edit a review
+* ``DELETE /api/:reviews/:id`` - delete a review
