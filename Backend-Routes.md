@@ -3,7 +3,7 @@
 
 # API Endpoints
 ### Users
-* ``GET /api/users/:id`` - Get the customer's cart items, payment information, preferences, favorites, ect...
+* ``GET /api/users/:id`` - Get the customer's preferences, favorites, and edit profile button
 * ``POST /api/users/`` - Create a new user account
 * ``PATCH /api/users/`` - Update user account information, payment information
 * ``DELETE /api/users/`` - Delete user account
