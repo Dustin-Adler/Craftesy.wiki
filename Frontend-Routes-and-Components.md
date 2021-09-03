@@ -19,6 +19,7 @@
 
 * ``/cart``: **Route**
     * ``cartIndex`` : _Component_
+        * ``paymentInfo`` : _Component_
 
 ## Bonus
 All bonus routes will be implemented as containers which would utilize the ``productIndex`` as the _Component_.
