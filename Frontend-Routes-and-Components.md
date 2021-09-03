@@ -11,36 +11,20 @@
 * ``/``: **Route**
     * ``navLinks`` _Component_
     * ``footer`` _Component_
-    * ``splash`` _Component_
+    * ``productIndex`` _Component_
     * ``login`` _Modal_ Etsy only has a modal on the main page that can be used to sign in.
 
+* ``/products/${productId}``: **Route**
+    * ``productIndexItem`` _Component_
+
 * ``/cart``: **Route**
-    * ``cart-items`` : _Component_
+    * ``cartIndex`` : _Component_
 
-* ``/${category}/:id/details`` **Route**
-    * ``productDetails`` : _Component_
-    * ``productReviews`` : _Component_
-
+## Bonus
+All bonus routes will be implemented as containers which would utilize the ``productIndex`` as the _Component_.
 * ``/weapons``: **Route**
-    * ``swordsProduct`` : _Component_
-
 * ``/armor``: **Route**
-    * ``armorProduct`` : _Component_
-
 * ``/alchemy``: **Route**
-    * ``alchemyProduct`` : _Component_
-
 * ``/enchantments``: **Route**
-    * ``enchantmentsProduct`` : _Component_
-
 * ``/woodworking``: **Route**
-    * ``woodworkingProduct`` : _Component_
-
 * ``/metallurgy``: **Route**
-    * ``metallurgyProduct`` : _Component_
-
-* ``/deals``: **Route**
-    * ``dealsProduct`` : _Component_
-
-* ``/deals``: **Route**
-    * ``dealsProduct`` : _Component_
