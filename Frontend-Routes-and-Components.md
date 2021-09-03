@@ -9,7 +9,7 @@
 # Frontend routing is laid out as below
 
 * ``/``: **Route**
-    * ``nav links`` _Component_
+    * ``navLinks`` _Component_
     * ``footer`` _Component_
     * ``splash`` _Component_
     * ``login`` _Modal_ Etsy only has a modal on the main page that can be used to sign in.
@@ -18,29 +18,29 @@
     * ``cart-items`` : _Component_
 
 * ``/${category}/:id/details`` **Route**
-    * ``product-details`` : _Component_
-    * ``product-reviews`` : _Component_
+    * ``productDetails`` : _Component_
+    * ``productReviews`` : _Component_
 
 * ``/weapons``: **Route**
-    * ``swords-product`` : _Component_
+    * ``swordsProduct`` : _Component_
 
 * ``/armor``: **Route**
-    * ``armor-product`` : _Component_
+    * ``armorProduct`` : _Component_
 
 * ``/alchemy``: **Route**
-    * ``alchemy-product`` : _Component_
+    * ``alchemyProduct`` : _Component_
 
 * ``/enchantments``: **Route**
-    * ``enchantments-product`` : _Component_
+    * ``enchantmentsProduct`` : _Component_
 
 * ``/woodworking``: **Route**
-    * ``woodworking-product`` : _Component_
+    * ``woodworkingProduct`` : _Component_
 
 * ``/metallurgy``: **Route**
-    * ``metallurgy-product`` : _Component_
+    * ``metallurgyProduct`` : _Component_
 
 * ``/deals``: **Route**
-    * ``deals-product`` : _Component_
+    * ``dealsProduct`` : _Component_
 
 * ``/deals``: **Route**
-    * ``deals-product`` : _Component_
+    * ``dealsProduct`` : _Component_
