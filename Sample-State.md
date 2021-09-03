@@ -4,55 +4,53 @@
         user: {
             1: {
               id: 1,
-              name: "Dustin",
+              firstName: "Dustin",
               email: "email@email.email",     
             },
         product: {
             1: {
               id: 1,
-              productName: "Iron long sword",
+              name: "Iron long sword",
               sellerId: 1,
               description: "Stick them with the pointy end.",
+              price: 35.00
               reviews: [1],
-              rating: 5,
             },
             2: {
               id: 2,
-              productName: "Witches hat",
+              name: "Witches hat",
               sellerId: 1,
               description: "Gives you witchy powers",
+              price: 155.00
               reviews: [2],
-              rating: 2,
             },
         },
         review: {
             1: {
               id: 1,
               product_id: 2,
-              reviewer_id: 1,
-              comment: "Stuck them with the pointy end, it worked.",
+              author_id: 1,
+              body: "Stuck them with the pointy end. It worked.",
               rating: 5,
             },
             2: {
               id: 2,
               product_id: 2,
-              reviewer_id: 1,
-              comment: "I'm a Witch, this is a hat, when I wear it, it's a Witch's hat. Can't say the same for you.",
+              author_id: 1,
+              body: "I'm a Witch, this is a hat, when I wear it, it's a Witch's hat. Can't say the same for you.",
               rating: 2,
             },
         },
-        Cart: {
+        cart: {
             1: {
               id: 1,
               productId: 2,
               userId: 1,
-              quantity: 1,
             },
             2: {
               id: 2,
               productId: 1,
               userId: 1,
-              quantity: 1,
             },
         },
         ui: {
