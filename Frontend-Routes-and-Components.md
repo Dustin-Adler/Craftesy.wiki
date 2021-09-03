@@ -16,9 +16,12 @@
 
 * ``/products/${productId}``: **Route**
     * ``productIndexItem`` _Component_
+    * ``productReviews`` _Component_
+    * ``purchaseForm`` _Component_
 
 * ``/cart``: **Route**
     * ``cartIndex`` : _Component_
+        * ``cartIndexItem`` : _Component_
         * ``paymentInfo`` : _Component_
 
 ## Bonus
