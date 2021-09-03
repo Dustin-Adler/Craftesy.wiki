@@ -28,15 +28,15 @@
         review: {
             1: {
               id: 1,
-              product_id: 2,
-              author_id: 1,
+              productId: 2,
+              authorId: 1,
               body: "Stuck them with the pointy end. It worked.",
               rating: 5,
             },
             2: {
               id: 2,
-              product_id: 2,
-              author_id: 1,
+              productId: 2,
+              authorId: 1,
               body: "I'm a Witch, this is a hat, when I wear it, it's a Witch's hat. Can't say the same for you.",
               rating: 2,
             },
